@@ -1,0 +1,607 @@
+ECG_ID,Patient_ID,AHA_code,CHN_code,Normal,Sinus,TWave,QTc
+P03000_E01,P03000,'A2','A2',True,False,False,False
+P03001_E01,P03001,'C21';'L145';'L147','C13';'L121';'L123',False,True,True,False
+P03002_E01,P03002,'C21';'L147','C13';'L123',False,True,True,False
+P03006_E01,P03006,'Left ventricular high voltage';'Prolonged QTc interval';'L150','J106';'L125';'L128',False,False,False,True
+P03007_E01,P03007,'C21';'L147';'Suggests208','C13';'L123';'Hyperkalemia',False,True,True,False
+P03009_E01,P03009,'A1','A1',True,False,False,False
+P03010_E01,P03010,'C21','C13',False,True,False,False
+P03010_E02,P03010,'A1','A1',True,False,False,False
+P03013_E01,P03013,'A1','A1',True,False,False,False
+P03014_E01,P03014,'C23';'L147','C15';'L123',False,False,True,False
+P03016_E01,P03016,'C21';'L147','C13';'L123',False,True,True,False
+P03018_E01,P03018,'C21';'L145+Modifier363';'L147';'Suggests210','C13';'L121+Elevation';'L123';'Hypocalcemia',False,True,True,False
+P03019_E01,P03019,'C21','C13',False,True,False,False
+P03023_E01,P03023,'C21';'L147','C13';'L123',False,True,True,False
+P03024_E01,P03024,'C21';'L145+Modifier362';'L147';'L148';'Prolonged QTc interval','C13';'L121+Depression';'L123';'L124';'L125',False,True,True,True
+P03029_E01,P03029,'A1','A1',True,False,False,False
+P03030_E01,P03030,'C21';'L147','C13';'L123',False,True,True,False
+P03032_E01,P03032,'A2','A2',True,False,False,False
+P03034_E01,P03034,'L147';'L150','L123';'L128',False,False,True,False
+P03035_E01,P03035,'L147','L123',False,False,True,False
+P03035_E02,P03035,'L147','L123',False,False,True,False
+P03036_E01,P03036,'Abnormal precordial R-wave progression';'L147','J110';'L123',False,False,True,False
+P03037_E01,P03037,'C21';'L147','C13';'L123',False,True,True,False
+P03039_E01,P03039,'C21';'Abnormal Q wave','C13';'L134',False,True,False,False
+P03040_E01,P03040,'L147','L123',False,False,True,False
+P03041_E01,P03041,'A1','A1',True,False,False,False
+P03043_E01,P03043,'C21','C13',False,True,False,False
+P03044_E01,P03044,'C21';'L147','C13';'L123',False,True,True,False
+P03045_E01,P03045,'I106';'L145';'L147';'L148';'Prolonged QTc interval';'Suggests208';'Suggests210','I87';'L121';'L123';'L124';'L125';'Hyperkalemia';'Hypocalcemia',False,False,True,True
+P03047_E01,P03047,'Prolonged QTc interval','L125',False,False,False,True
+P03047_E02,P03047,'C23';'Prolonged QTc interval','C15';'L125',False,False,False,True
+P03048_E01,P03048,'C21';'Left ventricular high voltage';'L147','C13';'J106';'L123',False,True,True,False
+P03049_E01,P03049,'C21';'L147','C13';'L123',False,True,True,False
+P03050_E01,P03050,'L147','L123',False,False,True,False
+P03051_E01,P03051,'C22';'C23';'Osborn wave';'L145+Modifier362';'L147';'L155','C14';'C15';'I97';'L121+Depression';'L123';'L133',False,False,True,False
+P03052_E01,P03052,'L147','L123',False,False,True,False
+P03054_E02,P03054,'C21','C13',False,True,False,False
+P03055_E01,P03055,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03056_E01,P03056,'L147','L123',False,False,True,False
+P03057_E01,P03057,'L147','L123',False,False,True,False
+P03059_E01,P03059,'A1','A1',True,False,False,False
+P03060_E01,P03060,'C21','C13',False,True,False,False
+P03061_E01,P03061,'C21';'Abnormal Q wave','C13';'L134',False,True,False,False
+P03063_E01,P03063,'A1','A1',True,False,False,False
+P03064_E01,P03064,'L147';'Suggests208','L123';'Hyperkalemia',False,False,True,False
+P03066_E01,P03066,'L145';'L147';'L148';'Prolonged QTc interval';'Suggests210','L121';'L123';'L124';'L125';'Hypocalcemia',False,False,True,True
+P03067_E01,P03067,'A1','A1',True,False,False,False
+P03068_E01,P03068,'C21','C13',False,True,False,False
+P03072_E01,P03072,'A1','A1',True,False,False,False
+P03074_E01,P03074,'C21';'J125';'L146';'L150';'Suggests211','C13';'J(111+112+113)';'L122';'L128';'Hypokalemia or drug effect',False,True,False,False
+P03076_E01,P03076,'C21';'L155','C13';'L133',False,True,False,False
+P03077_E01,P03077,'Atrial escape complex(es)';'L147','D37';'L123',False,False,True,False
+P03081_E01,P03081,'C21';'L147','C13';'L123',False,True,True,False
+P03082_E01,P03082,'L147','L123',False,False,True,False
+P03082_E02,P03082,'A1','A1',True,False,False,False
+P03083_E01,P03083,'C21';'L147','C13';'L123',False,True,True,False
+P03084_E01,P03084,'C21';'D37';'E52';'H86';'I105';'L145+Modifier362';'L145+Modifier363';'Suggests208';'Suggests210','C13';'D28';'E50';'H78';'I86';'L121+Depression';'L121+Elevation';'Hyperkalemia';'Hypocalcemia',False,True,False,False
+P03089_E01,P03089,'C21';'Left ventricular high voltage';'L147','C13';'J106';'L123',False,True,True,False
+P03090_E01,P03090,'A1','A1',True,False,False,False
+P03092_E01,P03092,'C21';'L147','C13';'L123',False,True,True,False
+P03094_E01,P03094,'C21';'L147','C13';'L123',False,True,True,False
+P03094_E02,P03094,'C21';'L147+Modifier367','C13';'L123+Inversion',False,True,False,False
+P03095_E01,P03095,'L145+Modifier363';'L147';'Prolonged QTc interval','L121+Elevation';'L123';'L125',False,False,True,True
+P03096_E01,P03096,'L147','L123',False,False,True,False
+P03097_E01,P03097,'C21';'Prolonged QTc interval','C13';'L125',False,True,False,True
+P03097_E02,P03097,'C21','C13',False,True,False,False
+P03098_E01,P03098,'C21';'J120';'K142';'L146','C13';'J99';'K117';'L122',False,True,False,False
+P03099_E01,P03099,'L147','L123',False,False,True,False
+P03101_E01,P03101,'L147';'L150';'Suggests211','L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03102_E01,P03102,'A1','A1',True,False,False,False
+P03105_E02,P03105,'C21';'L147','C13';'L123',False,True,True,False
+P03107_E01,P03107,'A1','A1',True,False,False,False
+P03109_E01,P03109,'A1','A1',True,False,False,False
+P03110_E01,P03110,'C21';'I101','C13';'I83',False,True,False,False
+P03111_E01,P03111,'L147','L123',False,False,True,False
+P03111_E02,P03111,'L147','L123',False,False,True,False
+P03113_E01,P03113,'C21';'L147','C13';'L123',False,True,True,False
+P03114_E01,P03114,'C23';'L147','C15';'L123',False,False,True,False
+P03116_E01,P03116,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03118_E01,P03118,'A1','A1',True,False,False,False
+P03119_E02,P03119,'A2','A2',True,False,False,False
+P03121_E01,P03121,'C21';'L147','C13';'L123',False,True,True,False
+P03122_E01,P03122,'C21';'L146','C13';'L122',False,True,False,False
+P03122_E02,P03122,'A1','A1',True,False,False,False
+P03126_E01,P03126,'C21';'L147','C13';'L123',False,True,True,False
+P03126_E02,P03126,'C21';'L147','C13';'L123',False,True,True,False
+P03127_E01,P03127,'D37';'H89';'Nonspecific intraventricular block';'Osborn wave';'L147';'L148';'Prolonged QTc interval','D28';'H81';'I88';'I97';'L123';'L124';'L125',False,False,True,True
+P03127_E02,P03127,'C22';'Nonspecific intraventricular block';'Osborn wave';'L147';'L148';'Prolonged QTc interval';'L150','C14';'I88';'I97';'L123';'L124';'L125';'L128',False,False,True,True
+P03128_E01,P03128,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03129_E01,P03129,'C21';'J125';'L147','C13';'J(111+112+113)';'L123',False,True,True,False
+P03130_E01,P03130,'A2','A2',True,False,False,False
+P03131_E01,P03131,'A1','A1',True,False,False,False
+P03134_E01,P03134,'C21';'I105';'K140';'K143';'L146','C13';'I86';'K114';'K118';'L122',False,True,False,False
+P03137_E01,P03137,'L147','L123',False,False,True,False
+P03137_E02,P03137,'L147';'Suggests208','L123';'Hyperkalemia',False,False,True,False
+P03138_E01,P03138,'C21';'L147','C13';'L123',False,True,True,False
+P03139_E01,P03139,'C21','C13',False,True,False,False
+P03140_E01,P03140,'L147','L123',False,False,True,False
+P03145_E01,P03145,'C21';'J125';'L147';'Suggests211','C13';'J(111+112+113)';'L123';'Hypokalemia or drug effect',False,True,True,False
+P03146_E01,P03146,'L147','L123',False,False,True,False
+P03148_E01,P03148,'C21';'F60+Modifier310','C13';'F55+Frequent',False,True,False,False
+P03150_E01,P03150,'L148';'Prolonged QTc interval','L124';'L125',False,False,False,True
+P03151_E01,P03151,'C21';'L147+Modifier367';'L149','C13';'L123+Inversion';'L126',False,True,False,False
+P03152_E01,P03152,'Prolonged QTc interval','L125',False,False,False,True
+P03154_E01,P03154,'L147';'L150';'Suggests211','L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03155_E01,P03155,'C21';'L146','C13';'L122',False,True,False,False
+P03158_E01,P03158,'C21';'L145+Modifier363';'L148';'Prolonged QTc interval','C13';'L121+Elevation';'L124';'L125',False,True,False,True
+P03159_E01,P03159,'L147','L123',False,False,True,False
+P03160_E01,P03160,'C21';'L145+Modifier363';'L147','C13';'L121+Elevation';'L123',False,True,True,False
+P03161_E01,P03161,'A1','A1',True,False,False,False
+P03163_E01,P03163,'C21';'L147','C13';'L123',False,True,True,False
+P03164_E01,P03164,'C21';'Left ventricular high voltage';'L148';'Suggests211','C13';'J106';'L124';'Hypokalemia or drug effect',False,True,False,False
+P03164_E02,P03164,'C21','C13',False,True,False,False
+P03166_E01,P03166,'C21';'L145+Modifier363';'L147','C13';'L121+Elevation';'L123',False,True,True,False
+P03167_E01,P03167,'L147','L123',False,False,True,False
+P03168_E01,P03168,'C21';'L147','C13';'L123',False,True,True,False
+P03170_E01,P03170,'L147','L123',False,False,True,False
+P03172_E01,P03172,'A2','A2',True,False,False,False
+P03174_E01,P03174,'A1','A1',True,False,False,False
+P03177_E01,P03177,'A1','A1',True,False,False,False
+P03179_E01,P03179,'C21';'L146','C13';'L122',False,True,False,False
+P03179_E03,P03179,'C21';'L145+Modifier363';'L147+Modifier367','C13';'L121+Elevation';'L123+Inversion',False,True,False,False
+P03180_E01,P03180,'C21';'L147','C13';'L123',False,True,True,False
+P03181_E01,P03181,'C21';'F60+Modifier310','C13';'F55+Frequent',False,True,False,False
+P03183_E01,P03183,'C21';'L147','C13';'L123',False,True,True,False
+P03184_E01,P03184,'A1','A1',True,False,False,False
+P03185_E01,P03185,'C21';'F60+Modifier310';'L145+Modifier363';'L146';'L147+Modifier367','C13';'F55+Frequent';'L121+Elevation';'L122';'L123+Inversion',False,True,False,False
+P03187_E01,P03187,'L145+Modifier362';'L145+Modifier363';'L147+Modifier367';'L148';'Prolonged QTc interval';'M161+Modifier330';'M162+Modifier330','L121+Depression';'L121+Elevation';'L123+Inversion';'L124';'L125';'M139+Acute';'M140+Acute',False,False,False,True
+P03188_E01,P03188,'A1','A1',True,False,False,False
+P03189_E01,P03189,'A1','A1',True,False,False,False
+P03190_E01,P03190,'C21','C13',False,True,False,False
+P03191_E01,P03191,'C23';'L147','C15';'L123',False,False,True,False
+P03192_E01,P03192,'A1','A1',True,False,False,False
+P03194_E01,P03194,'A2','A2',True,False,False,False
+P03195_E01,P03195,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03199_E01,P03199,'I105';'L147','I86';'L123',False,False,True,False
+P03199_E02,P03199,'C21';'I105';'K141';'K142';'K143';'L146','C13';'I86';'K115';'K117';'K118';'L122',False,True,False,False
+P03200_E02,P03200,'C21';'F60+Modifier310';'F60+Modifier342','C13';'F55+Frequent';'F64',False,True,False,False
+P03201_E01,P03201,'C21';'J125';'L147','C13';'J(111+112+113)';'L123',False,True,True,False
+P03202_E01,P03202,'A1','A1',True,False,False,False
+P03206_E01,P03206,'A1','A1',True,False,False,False
+P03208_E01,P03208,'A1','A1',True,False,False,False
+P03210_E01,P03210,'A1','A1',True,False,False,False
+P03212_E01,P03212,'C21';'I108','C13';'I89',False,True,False,False
+P03213_E01,P03213,'C21';'I101';'I106';'Prolonged QTc interval','C13';'I83';'I87';'L125',False,True,False,True
+P03228_E01,P03228,'A1','A1',True,False,False,False
+P03232_E01,P03232,'C21';'K141';'K143','C13';'K115';'K118',False,True,False,False
+P03233_E01,P03233,'J125';'L147';'L150';'Suggests211','J(111+112+113)';'L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03235_E01,P03235,'L147','L123',False,False,True,False
+P03238_E01,P03238,'C21';'I106';'L146','C13';'I87';'L122',False,True,False,False
+P03249_E01,P03249,'Prolonged QTc interval','L125',False,False,False,True
+P03255_E01,P03255,'C21';'L147','C13';'L123',False,True,True,False
+P03260_E01,P03260,'C23';'L147','C15';'L123',False,False,True,False
+P03264_E01,P03264,'A1','A1',True,False,False,False
+P03265_E01,P03265,'A1','A1',True,False,False,False
+P03268_E01,P03268,'C21';'F60+Modifier308','C13';'F55+Occasional',False,True,False,False
+P03270_E01,P03270,'A1','A1',True,False,False,False
+P03271_E02,P03271,'A2','A2',True,False,False,False
+P03273_E01,P03273,'A1','A1',True,False,False,False
+P03277_E01,P03277,'A1','A1',True,False,False,False
+P03288_E01,P03288,'A1','A1',True,False,False,False
+P03289_E01,P03289,'L147','L123',False,False,True,False
+P03290_E01,P03290,'A1','A1',True,False,False,False
+P03291_E01,P03291,'A1','A1',True,False,False,False
+P03291_E02,P03291,'A1','A1',True,False,False,False
+P03291_E03,P03291,'A1','A1',True,False,False,False
+P03292_E01,P03292,'A1','A1',True,False,False,False
+P03298_E01,P03298,'Left ventricular high voltage';'L147','J106';'L123',False,False,True,False
+P03300_E01,P03300,'J125';'L147','J(111+112+113)';'L123',False,False,True,False
+P03304_E01,P03304,'A1','A1',True,False,False,False
+P03305_E01,P03305,'L147','L123',False,False,True,False
+P03306_E01,P03306,'A1','A1',True,False,False,False
+P03307_E01,P03307,'C21';'L147','C13';'L123',False,True,True,False
+P03308_E01,P03308,'C23';'L147','C15';'L123',False,False,True,False
+P03309_E01,P03309,'A1','A1',True,False,False,False
+P03312_E01,P03312,'C21';'L147','C13';'L123',False,True,True,False
+P03313_E01,P03313,'C21','C13',False,True,False,False
+P03314_E01,P03314,'A1','A1',True,False,False,False
+P03317_E01,P03317,'L147';'Prolonged QTc interval','L123';'L125',False,False,True,True
+P03318_E01,P03318,'A1','A1',True,False,False,False
+P03319_E01,P03319,'Left ventricular high voltage';'L147';'Suggests208','J106';'L123';'Hyperkalemia',False,False,True,False
+P03321_E01,P03321,'A2','A2',True,False,False,False
+P03324_E01,P03324,'I105';'L147','I86';'L123',False,False,True,False
+P03325_E01,P03325,'C21';'Left ventricular high voltage';'L145+Modifier363';'L147','C13';'J106';'L121+Elevation';'L123',False,True,True,False
+P03328_E01,P03328,'C23';'L147','C15';'L123',False,False,True,False
+P03330_E01,P03330,'C21';'J120';'J125','C13';'J99';'J(111+112+113)',False,True,False,False
+P03331_E01,P03331,'C21';'L145+Modifier363';'L146';'L147+Modifier367','C13';'L121+Elevation';'L122';'L123+Inversion',False,True,False,False
+P03338_E01,P03338,'A1','A1',True,False,False,False
+P03340_E01,P03340,'A1','A1',True,False,False,False
+P03341_E01,P03341,'A1','A1',True,False,False,False
+P03346_E01,P03346,'A1','A1',True,False,False,False
+P03350_E01,P03350,'L147','L123',False,False,True,False
+P03353_E01,P03353,'A1','A1',True,False,False,False
+P03355_E01,P03355,'C21','C13',False,True,False,False
+P03356_E01,P03356,'C21';'L145+Modifier363';'L147','C13';'L121+Elevation';'L123',False,True,True,False
+P03360_E01,P03360,'L147','L123',False,False,True,False
+P03361_E01,P03361,'C21';'L146';'Abnormal Q wave','C13';'L122';'L134',False,True,False,False
+P03363_E01,P03363,'Osborn wave';'L145+Modifier362';'L145+Modifier363';'L147';'L148';'Prolonged QTc interval','I97';'L121+Depression';'L121+Elevation';'L123';'L124';'L125',False,False,True,True
+P03363_E02,P03363,'Osborn wave';'L148';'Prolonged QTc interval','I97';'L124';'L125',False,False,False,True
+P03368_E01,P03368,'F60+Modifier308';'J125';'L147','F55+Occasional';'J(111+112+113)';'L123',False,False,True,False
+P03368_E02,P03368,'A1','A1',True,False,False,False
+P03368_E03,P03368,'J125';'L147','J(111+112+113)';'L123',False,False,True,False
+P03369_E01,P03369,'C21';'D30+Modifier310','C13';'D21+Frequent',False,True,False,False
+P03370_E01,P03370,'A1','A1',True,False,False,False
+P03372_E01,P03372,'C21';'F60+Modifier310','C13';'F55+Frequent',False,True,False,False
+P03372_E02,P03372,'C21';'F60+Modifier310';'H80','C13';'F55+Frequent';'H72',False,True,False,False
+P03374_E01,P03374,'A1','A1',True,False,False,False
+P03375_E01,P03375,'C21','C13',False,True,False,False
+P03378_E01,P03378,'C21','C13',False,True,False,False
+P03379_E01,P03379,'C21';'L146','C13';'L122',False,True,False,False
+P03380_E02,P03380,'C21','C13',False,True,False,False
+P03381_E01,P03381,'Prolonged QTc interval','L125',False,False,False,True
+P03382_E01,P03382,'L147';'L150','L123';'L128',False,False,True,False
+P03383_E01,P03383,'A2','A2',True,False,False,False
+P03384_E01,P03384,'C21';'I106';'J120';'Prolonged QTc interval','C13';'I87';'J99';'L125',False,True,False,True
+P03385_E01,P03385,'C21';'L147','C13';'L123',False,True,True,False
+P03386_E01,P03386,'L147','L123',False,False,True,False
+P03387_E01,P03387,'A1','A1',True,False,False,False
+P03388_E01,P03388,'C21';'L147','C13';'L123',False,True,True,False
+P03390_E01,P03390,'Osborn wave';'L145+Modifier362';'L147';'L155','I97';'L121+Depression';'L123';'L133',False,False,True,False
+P03391_E01,P03391,'A1','A1',True,False,False,False
+P03393_E02,P03393,'C21';'L145+Modifier362';'Suggests202';'Suggests208','C13';'L121+Depression';'Brugada abnormality';'Hyperkalemia',False,True,False,False
+P03394_E01,P03394,'A1','A1',True,False,False,False
+P03394_E02,P03394,'A1','A1',True,False,False,False
+P03395_E01,P03395,'L147','L123',False,False,True,False
+P03396_E01,P03396,'A1','A1',True,False,False,False
+P03397_E01,P03397,'Osborn wave';'L145+Modifier362';'L147';'L155','I97';'L121+Depression';'L123';'L133',False,False,True,False
+P03398_E01,P03398,'A1','A1',True,False,False,False
+P03400_E01,P03400,'A1','A1',True,False,False,False
+P03407_E01,P03407,'C21';'I105';'L147','C13';'I86';'L123',False,True,True,False
+P03408_E04,P03408,'I105';'L147';'L150';'Suggests211','I86';'L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03408_E05,P03408,'C23';'L147';'L150','C15';'L123';'L128',False,False,True,False
+P03408_E06,P03408,'L147';'L150';'Suggests211','L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03409_E01,P03409,'L147';'L148','L123';'L124',False,False,True,False
+P03409_E02,P03409,'A1','A1',True,False,False,False
+P03410_E01,P03410,'A1','A1',True,False,False,False
+P03411_E01,P03411,'L147','L123',False,False,True,False
+P03412_E01,P03412,'C23';'L147','C15';'L123',False,False,True,False
+P03413_E01,P03413,'L147','L123',False,False,True,False
+P03415_E01,P03415,'C21';'J120';'K143','C13';'J99';'K118',False,True,False,False
+P03416_E01,P03416,'A1','A1',True,False,False,False
+P03417_E01,P03417,'A1','A1',True,False,False,False
+P03418_E01,P03418,'A1','A1',True,False,False,False
+P03419_E01,P03419,'I101';'L147','I83';'L123',False,False,True,False
+P03420_E01,P03420,'A1','A1',True,False,False,False
+P03424_E01,P03424,'C21';'L147','C13';'L123',False,True,True,False
+P03427_E01,P03427,'L147';'Prolonged QTc interval','L123';'L125',False,False,True,True
+P03429_E01,P03429,'C21';'L147','C13';'L123',False,True,True,False
+P03430_E01,P03430,'A1','A1',True,False,False,False
+P03430_E02,P03430,'C21','C13',False,True,False,False
+P03432_E01,P03432,'A1','A1',True,False,False,False
+P03435_E01,P03435,'L147','L123',False,False,True,False
+P03441_E01,P03441,'C21';'L147','C13';'L123',False,True,True,False
+P03442_E01,P03442,'A1','A1',True,False,False,False
+P03443_E01,P03443,'L147','L123',False,False,True,False
+P03443_E02,P03443,'C21','C13',False,True,False,False
+P03444_E01,P03444,'A1','A1',True,False,False,False
+P03445_E01,P03445,'C21';'L145+Modifier363';'L147','C13';'L121+Elevation';'L123',False,True,True,False
+P03447_E01,P03447,'C21';'L147+Modifier367';'Prolonged QTc interval','C13';'L123+Inversion';'L125',False,True,False,True
+P03449_E01,P03449,'C21';'J125';'L147','C13';'J(111+112+113)';'L123',False,True,True,False
+P03450_E01,P03450,'C21';'L146','C13';'L122',False,True,False,False
+P03452_E01,P03452,'A1','A1',True,False,False,False
+P03454_E01,P03454,'Prolonged QTc interval','L125',False,False,False,True
+P03454_E02,P03454,'A2','A2',True,False,False,False
+P03455_E02,P03455,'C21';'I108','C13';'I89',False,True,False,False
+P03456_E01,P03456,'A1','A1',True,False,False,False
+P03457_E01,P03457,'C21';'F60+Modifier308','C13';'F55+Occasional',False,True,False,False
+P03464_E01,P03464,'L147','L123',False,False,True,False
+P03465_E01,P03465,'First-degree AV block';'L147','H74';'L123',False,False,True,False
+P03466_E02,P03466,'A1','A1',True,False,False,False
+P03467_E01,P03467,'C23';'L147','C15';'L123',False,False,True,False
+P03474_E01,P03474,'L147','L123',False,False,True,False
+P03476_E01,P03476,'L147','L123',False,False,True,False
+P03478_E01,P03478,'L147';'L150','L123';'L128',False,False,True,False
+P03479_E01,P03479,'A1','A1',True,False,False,False
+P03481_E01,P03481,'C21';'L147','C13';'L123',False,True,True,False
+P03482_E01,P03482,'C21';'L147','C13';'L123',False,True,True,False
+P03484_E01,P03484,'A1','A1',True,False,False,False
+P03485_E01,P03485,'C23';'L147';'L148';'Prolonged QTc interval';'Suggests211','C15';'L123';'L124';'L125';'Hypokalemia or drug effect',False,False,True,True
+P03488_E01,P03488,'L145+Modifier363';'Prolonged QTc interval','L121+Elevation';'L125',False,False,False,True
+P03488_E02,P03488,'L148';'Prolonged QTc interval','L124';'L125',False,False,False,True
+P03490_E01,P03490,'A1','A1',True,False,False,False
+P03491_E01,P03491,'C21','C13',False,True,False,False
+P03492_E01,P03492,'C23';'L147','C15';'L123',False,False,True,False
+P03494_E01,P03494,'C21';'L147','C13';'L123',False,True,True,False
+P03497_E01,P03497,'C21';'L145+Modifier363';'L147';'Suggests208','C13';'L121+Elevation';'L123';'Hyperkalemia',False,True,True,False
+P03498_E01,P03498,'L147','L123',False,False,True,False
+P03502_E01,P03502,'L147','L123',False,False,True,False
+P03504_E02,P03504,'A1','A1',True,False,False,False
+P03505_E01,P03505,'L145';'L147';'Suggests208';'Suggests210','L121';'L123';'Hyperkalemia';'Hypocalcemia',False,False,True,False
+P03506_E01,P03506,'C21';'L147','C13';'L123',False,True,True,False
+P03508_E01,P03508,'C22';'C23';'L147','C14';'C15';'L123',False,False,True,False
+P03510_E01,P03510,'C21';'I105';'L147','C13';'I86';'L123',False,True,True,False
+P03512_E02,P03512,'A1','A1',True,False,False,False
+P03515_E02,P03515,'A1','A1',True,False,False,False
+P03517_E01,P03517,'A1','A1',True,False,False,False
+P03518_E02,P03518,'A2','A2',True,False,False,False
+P03520_E01,P03520,'C21';'L147','C13';'L123',False,True,True,False
+P03521_E01,P03521,'A1','A1',True,False,False,False
+P03523_E01,P03523,'C21','C13',False,True,False,False
+P03524_E02,P03524,'C21';'L146','C13';'L122',False,True,False,False
+P03524_E03,P03524,'L147';'L150';'Suggests211','L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03525_E01,P03525,'C21';'L147';'L150','C13';'L123';'L128',False,True,True,False
+P03526_E01,P03526,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03526_E02,P03526,'C21';'J120';'J125';'Suggests208';'Suggests210','C13';'J99';'J(111+112+113)';'Hyperkalemia';'Hypocalcemia',False,True,False,False
+P03527_E01,P03527,'L147','L123',False,False,True,False
+P03529_E01,P03529,'C23';'L147';'L150','C15';'L123';'L128',False,False,True,False
+P03530_E01,P03530,'L147','L123',False,False,True,False
+P03531_E01,P03531,'L147','L123',False,False,True,False
+P03532_E01,P03532,'C21';'L147';'Suggests208','C13';'L123';'Hyperkalemia',False,True,True,False
+P03534_E01,P03534,'A2','A2',True,False,False,False
+P03535_E01,P03535,'C21';'J125';'L145+Modifier362';'L145+Modifier363';'L147','C13';'J(111+112+113)';'L121+Depression';'L121+Elevation';'L123',False,True,True,False
+P03535_E02,P03535,'C21','C13',False,True,False,False
+P03539_E01,P03539,'L147','L123',False,False,True,False
+P03540_E01,P03540,'L147','L123',False,False,True,False
+P03541_E01,P03541,'C21';'L147','C13';'L123',False,True,True,False
+P03543_E01,P03543,'L147','L123',False,False,True,False
+P03544_E02,P03544,'A2','A2',True,False,False,False
+P03546_E01,P03546,'L147','L123',False,False,True,False
+P03548_E01,P03548,'L147';'L150';'Suggests211','L123';'L128';'Hypokalemia or drug effect',False,False,True,False
+P03550_E01,P03550,'C21';'J121','C13';'J100',False,True,False,False
+P03552_E01,P03552,'A1','A1',True,False,False,False
+P03553_E01,P03553,'L147','L123',False,False,True,False
+P03554_E02,P03554,'A1','A1',True,False,False,False
+P03557_E01,P03557,'L147','L123',False,False,True,False
+P03557_E02,P03557,'A1','A1',True,False,False,False
+P03558_E01,P03558,'C21';'L146','C13';'L122',False,True,False,False
+P03559_E01,P03559,'C23';'L146';'L147','C15';'L122';'L123',False,False,True,False
+P03560_E01,P03560,'C21';'L147','C13';'L123',False,True,True,False
+P03561_E01,P03561,'C21','C13',False,True,False,False
+P03562_E01,P03562,'C21';'J125';'L146','C13';'J(111+112+113)';'L122',False,True,False,False
+P03565_E01,P03565,'C21';'L146';'L148';'L152';'Suggests211','C13';'L122';'L124';'L130';'Hypokalemia or drug effect',False,True,False,False
+P03566_E01,P03566,'C21';'L147','C13';'L123',False,True,True,False
+P03567_E01,P03567,'C21';'Left ventricular high voltage';'Abnormal Q wave','C13';'J106';'L134',False,True,False,False
+P03567_E02,P03567,'C21';'Left ventricular high voltage';'Abnormal Q wave','C13';'J106';'L134',False,True,False,False
+P03568_E01,P03568,'C21';'L147','C13';'L123',False,True,True,False
+P03569_E01,P03569,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03571_E01,P03571,'C21';'L145';'Suggests210','C13';'L121';'Hypocalcemia',False,True,False,False
+P03571_E02,P03571,'C21';'L145';'L147';'Suggests208';'Suggests210','C13';'L121';'L123';'Hyperkalemia';'Hypocalcemia',False,True,True,False
+P03573_E01,P03573,'C21';'L147';'L150','C13';'L123';'L128',False,True,True,False
+P03574_E01,P03574,'C21';'F60+Modifier308','C13';'F55+Occasional',False,True,False,False
+P03575_E01,P03575,'C21';'C23';'L147';'Suggests208','C13';'C15';'L123';'Hyperkalemia',False,True,True,False
+P03578_E01,P03578,'I105';'K141';'K142';'K143';'L147','I86';'K115';'K117';'K118';'L123',False,False,True,False
+P03579_E01,P03579,'C21','C13',False,True,False,False
+P03580_E01,P03580,'C21','C13',False,True,False,False
+P03581_E01,P03581,'K140';'K142';'L147','K114';'K117';'L123',False,False,True,False
+P03583_E01,P03583,'C21';'L147';'Suggests208','C13';'L123';'Hyperkalemia',False,True,True,False
+P03584_E01,P03584,'C21';'L145+Modifier362';'L155','C13';'L121+Depression';'L133',False,True,False,False
+P03585_E01,P03585,'Osborn wave';'L145+Modifier362';'L147';'L155','I97';'L121+Depression';'L123';'L133',False,False,True,False
+P03587_E01,P03587,'C21';'L145+Modifier363';'L147','C13';'L121+Elevation';'L123',False,True,True,False
+P03588_E01,P03588,'C21';'L145';'L147','C13';'L121';'L123',False,True,True,False
+P03588_E02,P03588,'C21';'L147','C13';'L123',False,True,True,False
+P03589_E01,P03589,'C21';'Prolonged QTc interval','C13';'L125',False,True,False,True
+P03590_E01,P03590,'L145';'L147';'Suggests210','L121';'L123';'Hypocalcemia',False,False,True,False
+P03591_E01,P03591,'C21';'L147','C13';'L123',False,True,True,False
+P03592_E01,P03592,'C21';'L146','C13';'L122',False,True,False,False
+P03593_E01,P03593,'C21';'L145';'Suggests210','C13';'L121';'Hypocalcemia',False,True,False,False
+P03594_E01,P03594,'C21';'L147';'Suggests211','C13';'L123';'Hypokalemia or drug effect',False,True,True,False
+P03596_E01,P03596,'L147','L123',False,False,True,False
+P03598_E03,P03598,'A1','A1',True,False,False,False
+P03600_E01,P03600,'L147';'Suggests211','L123';'Hypokalemia or drug effect',False,False,True,False
+P03601_E01,P03601,'C21';'D30+Modifier308','C13';'D21+Occasional',False,True,False,False
+P03601_E02,P03601,'C21';'D30+Modifier308','C13';'D21+Occasional',False,True,False,False
+P03602_E01,P03602,'L147','L123',False,False,True,False
+P03603_E02,P03603,'C21';'J125','C13';'J(111+112+113)',False,True,False,False
+P03605_E01,P03605,'A1','A1',True,False,False,False
+P03606_E01,P03606,'A2','A2',True,False,False,False
+P03606_E02,P03606,'C21','C13',False,True,False,False
+P03607_E01,P03607,'L147','L123',False,False,True,False
+P03608_E01,P03608,'C21','C13',False,True,False,False
+P03609_E01,P03609,'C21';'L147','C13';'L123',False,True,True,False
+P03610_E01,P03610,'C21';'L146','C13';'L122',False,True,False,False
+P03610_E03,P03610,'C21','C13',False,True,False,False
+P03614_E01,P03614,'A1','A1',True,False,False,False
+P03615_E01,P03615,'L147','L123',False,False,True,False
+P03617_E01,P03617,'A1','A1',True,False,False,False
+P03620_E01,P03620,'A1','A1',True,False,False,False
+P03622_E01,P03622,'A1','A1',True,False,False,False
+P03626_E01,P03626,'C22';'L147','C14';'L123',False,False,True,False
+P03629_E01,P03629,'C21';'D30+Modifier308','C13';'D21+Occasional',False,True,False,False
+P03631_E01,P03631,'A1','A1',True,False,False,False
+P03636_E02,P03636,'A1','A1',True,False,False,False
+P03637_E01,P03637,'C23';'L147','C15';'L123',False,False,True,False
+P03637_E02,P03637,'C21';'L145+Modifier362';'Suggests200','C13';'L121+Depression';'Acute pericarditis',False,True,False,False
+P03638_E01,P03638,'A1','A1',True,False,False,False
+P03639_E01,P03639,'A1','A1',True,False,False,False
+P03641_E01,P03641,'C21';'I106';'K143','C13';'I87';'K118',False,True,False,False
+P03642_E01,P03642,'A1','A1',True,False,False,False
+P03643_E01,P03643,'A1','A1',True,False,False,False
+P03645_E01,P03645,'A1','A1',True,False,False,False
+P03646_E01,P03646,'C21';'L146','C13';'L122',False,True,False,False
+P03647_E01,P03647,'A1','A1',True,False,False,False
+P03649_E01,P03649,'A1','A1',True,False,False,False
+P03651_E01,P03651,'C21';'I101';'I105';'K143';'Prolonged QTc interval','C13';'I83';'I86';'K118';'L125',False,True,False,True
+P03652_E01,P03652,'A1','A1',True,False,False,False
+P03653_E01,P03653,'C21','C13',False,True,False,False
+P03653_E02,P03653,'C21','C13',False,True,False,False
+P03655_E01,P03655,'A1','A1',True,False,False,False
+P03658_E01,P03658,'L147','L123',False,False,True,False
+P03659_E01,P03659,'L147';'Suggests208','L123';'Hyperkalemia',False,False,True,False
+P03660_E01,P03660,'C21';'K140';'K141';'K142';'L148';'Prolonged QTc interval','C13';'K114';'K115';'K117';'L124';'L125',False,True,False,True
+P03661_E01,P03661,'C21';'J121','C13';'J100',False,True,False,False
+P03662_E01,P03662,'A1','A1',True,False,False,False
+P03666_E01,P03666,'C23';'L147';'L150','C15';'L123';'L128',False,False,True,False
+P03667_E01,P03667,'A1';'L147','A1';'L123',False,False,True,False
+P03669_E01,P03669,'C23';'L145+Modifier362';'L147';'L155','C15';'L121+Depression';'L123';'L133',False,False,True,False
+P03670_E01,P03670,'A1','A1',True,False,False,False
+P03672_E01,P03672,'L147','L123',False,False,True,False
+P03673_E01,P03673,'C21';'L147','C13';'L123',False,True,True,False
+P03674_E01,P03674,'C21';'L147','C13';'L123',False,True,True,False
+P03675_E01,P03675,'C21';'L146','C13';'L122',False,True,False,False
+P03679_E01,P03679,'C21';'Left ventricular high voltage','C13';'J106',False,True,False,False
+P03680_E01,P03680,'A1','A1',True,False,False,False
+P03681_E01,P03681,'C21';'K142';'L146','C13';'K117';'L122',False,True,False,False
+P03687_E01,P03687,'C21';'J125';'L147','C13';'J(111+112+113)';'L123',False,True,True,False
+P03688_E01,P03688,'C21';'L147','C13';'L123',False,True,True,False
+P03691_E01,P03691,'L145';'L147';'N(180+181)','L121';'L123';'N(143+144)',False,False,True,False
+P03693_E01,P03693,'C21';'Osborn wave';'Left ventricular high voltage';'L145+Modifier362';'L155','C13';'I97';'J106';'L121+Depression';'L133',False,True,False,False
+P03694_E01,P03694,'C21';'L147','C13';'L123',False,True,True,False
+P03695_E01,P03695,'C21';'J125';'L145';'L147';'Suggests208';'Suggests210','C13';'J(111+112+113)';'L121';'L123';'Hyperkalemia';'Hypocalcemia',False,True,True,False
+P03697_E01,P03697,'L147','L123',False,False,True,False
+P03697_E02,P03697,'A1','A1',True,False,False,False
+P03704_E01,P03704,'C21';'L147','C13';'L123',False,True,True,False
+P03711_E01,P03711,'L147';'L150','L123';'L128',False,False,True,False
+P03711_E02,P03711,'C21';'L146','C13';'L122',False,True,False,False
+P03714_E01,P03714,'C23';'D30+Modifier308';'Left ventricular high voltage';'L147';'Prolonged QTc interval','C15';'D21+Occasional';'J106';'L123';'L125',False,False,True,True
+P03715_E01,P03715,'C21';'L147','C13';'L123',False,True,True,False
+P03716_E01,P03716,'C23';'L147','C15';'L123',False,False,True,False
+P03718_E01,P03718,'Left ventricular high voltage';'L147','J106';'L123',False,False,True,False
+P03722_E01,P03722,'L147','L123',False,False,True,False
+P03725_E01,P03725,'C21';'L146','C13';'L122',False,True,False,False
+P03727_E01,P03727,'C21';'I108';'L147','C13';'I89';'L123',False,True,True,False
+P03730_E01,P03730,'C21';'J120';'K143','C13';'J99';'K118',False,True,False,False
+P03738_E01,P03738,'L147','L123',False,False,True,False
+P03739_E01,P03739,'C21';'L147','C13';'L123',False,True,True,False
+P03741_E01,P03741,'A1','A1',True,False,False,False
+P03743_E02,P03743,'Left ventricular high voltage';'L147','J106';'L123',False,False,True,False
+P03745_E01,P03745,'A2','A2',True,False,False,False
+P03747_E01,P03747,'L147','L123',False,False,True,False
+P03751_E01,P03751,'L145+Modifier363';'L147','L121+Elevation';'L123',False,False,True,False
+P03752_E01,P03752,'L147','L123',False,False,True,False
+P03753_E01,P03753,'A1','A1',True,False,False,False
+P03755_E01,P03755,'A1','A1',True,False,False,False
+P03757_E01,P03757,'C23';'Left ventricular high voltage';'L147','C15';'J106';'L123',False,False,True,False
+P03758_E01,P03758,'A1','A1',True,False,False,False
+P03759_E01,P03759,'L148';'Prolonged QTc interval','L124';'L125',False,False,False,True
+P03761_E01,P03761,'J125';'L148';'Prolonged QTc interval','J(111+112+113)';'L124';'L125',False,False,False,True
+P03762_E02,P03762,'C21';'Left ventricular high voltage';'L147','C13';'J106';'L123',False,True,True,False
+P03763_E01,P03763,'E50';'I105';'J125';'L146';'L148';'Prolonged QTc interval';'L150';'Suggests211','E48';'I86';'J(111+112+113)';'L122';'L124';'L125';'L128';'Hypokalemia or drug effect',False,False,False,True
+P03763_E02,P03763,'E50';'I105';'L145';'L146';'L147';'L148';'Prolonged QTc interval';'L150';'Suggests205';'Suggests210','E48';'I86';'L121';'L122';'L123';'L124';'L125';'L128';'Digitalis effect';'Hypocalcemia',False,False,True,True
+P03763_E04,P03763,'E50';'L145';'L146';'L147';'L148';'Prolonged QTc interval';'L150';'Suggests205';'Suggests208';'Suggests210','E48';'L121';'L122';'L123';'L124';'L125';'L128';'Digitalis effect';'Hyperkalemia';'Hypocalcemia',False,False,True,True
+P03764_E01,P03764,'L147','L123',False,False,True,False
+P03766_E01,P03766,'C21';'Abnormal Q wave','C13';'L134',False,True,False,False
+P03766_E02,P03766,'C21','C13',False,True,False,False
+P03767_E01,P03767,'L147';'Suggests208','L123';'Hyperkalemia',False,False,True,False
+P03769_E01,P03769,'C21';'L147','C13';'L123',False,True,True,False
+P03771_E01,P03771,'C21';'L146','C13';'L122',False,True,False,False
+P03772_E01,P03772,'C21';'I101';'I106';'J125','C13';'I83';'I87';'J(111+112+113)',False,True,False,False
+P03772_E02,P03772,'C21';'I106';'L147+Modifier367','C13';'I87';'L123+Inversion',False,True,False,False
+P03774_E01,P03774,'C21','C13',False,True,False,False
+P03778_E01,P03778,'L147+Modifier367';'Prolonged QTc interval','L123+Inversion';'L125',False,False,False,True
+P03779_E01,P03779,'C21';'Osborn wave','C13';'I97',False,True,False,False
+P03780_E01,P03780,'C21','C13',False,True,False,False
+P03781_E01,P03781,'L147';'Suggests208','L123';'Hyperkalemia',False,False,True,False
+P03782_E01,P03782,'C23';'L147','C15';'L123',False,False,True,False
+P03784_E01,P03784,'A1','A1',True,False,False,False
+P03785_E01,P03785,'L147','L123',False,False,True,False
+P03787_E01,P03787,'L145+Modifier363';'L147';'Prolonged QTc interval','L121+Elevation';'L123';'L125',False,False,True,True
+P03789_E01,P03789,'A1','A1',True,False,False,False
+P03790_E01,P03790,'A1','A1',True,False,False,False
+P03791_E01,P03791,'L145';'L147','L121';'L123',False,False,True,False
+P03792_E01,P03792,'C21';'K140';'K142';'L146','C13';'K114';'K117';'L122',False,True,False,False
+P03795_E01,P03795,'A1','A1',True,False,False,False
+P03796_E01,P03796,'Left ventricular high voltage';'L145+Modifier363';'L147','J106';'L121+Elevation';'L123',False,False,True,False
+P03797_E01,P03797,'C23';'Prolonged QTc interval','C15';'L125',False,False,False,True
+P03798_E01,P03798,'A2','A2',True,False,False,False
+P03800_E01,P03800,'A1','A1',True,False,False,False
+P03802_E02,P03802,'A2','A2',True,False,False,False
+P03803_E01,P03803,'Prolonged QTc interval','L125',False,False,False,True
+P03804_E01,P03804,'C21';'E52';'J120';'L147','C13';'E50';'J99';'L123',False,True,True,False
+P03805_E01,P03805,'A1','A1',True,False,False,False
+P03806_E01,P03806,'L147','L123',False,False,True,False
+P03807_E01,P03807,'A1','A1',True,False,False,False
+P03809_E01,P03809,'A1','A1',True,False,False,False
+P03810_E01,P03810,'A2','A2',True,False,False,False
+P03812_E01,P03812,'C21';'I106';'K142';'Abnormal Q wave','C13';'I87';'K117';'L134',False,True,False,False
+P03813_E01,P03813,'I105';'Prolonged QTc interval','I86';'L125',False,False,False,True
+P03814_E01,P03814,'Prolonged QTc interval','L125',False,False,False,True
+P03816_E01,P03816,'L147','L123',False,False,True,False
+P03820_E01,P03820,'C21';'L146','C13';'L122',False,True,False,False
+P03821_E01,P03821,'A1','A1',True,False,False,False
+P03822_E01,P03822,'C21';'L147','C13';'L123',False,True,True,False
+P03823_E01,P03823,'L145+Modifier363';'L147','L121+Elevation';'L123',False,False,True,False
+P03825_E01,P03825,'C23';'L147','C15';'L123',False,False,True,False
+P03827_E01,P03827,'J124';'L147','J103';'L123',False,False,True,False
+P03830_E01,P03830,'C21','C13',False,True,False,False
+P03832_E01,P03832,'A2','A2',True,False,False,False
+P03832_E02,P03832,'A2','A2',True,False,False,False
+P03833_E01,P03833,'J124';'L147','J103';'L123',False,False,True,False
+P03834_E01,P03834,'A2','A2',True,False,False,False
+P03835_E01,P03835,'A1','A1',True,False,False,False
+P03837_E01,P03837,'C21';'L145';'Suggests210','C13';'L121';'Hypocalcemia',False,True,False,False
+P03839_E01,P03839,'C21';'L147','C13';'L123',False,True,True,False
+P03847_E01,P03847,'Prolonged QTc interval','L125',False,False,False,True
+P03847_E02,P03847,'A1','A1',True,False,False,False
+P03847_E03,P03847,'C23';'Prolonged QTc interval','C15';'L125',False,False,False,True
+P03850_E01,P03850,'C22';'L147','C14';'L123',False,False,True,False
+P03851_E01,P03851,'C22';'L147','C14';'L123',False,False,True,False
+P03855_E01,P03855,'C23';'I105';'Left ventricular high voltage';'K140';'L145+Modifier363';'L147','C15';'I86';'J106';'K114';'L121+Elevation';'L123',False,False,True,False
+P03856_E01,P03856,'L147','L123',False,False,True,False
+P03857_E02,P03857,'A2','A2',True,False,False,False
+P03860_E01,P03860,'A2','A2',True,False,False,False
+P03861_E01,P03861,'A1','A1',True,False,False,False
+P03862_E01,P03862,'A1','A1',True,False,False,False
+P03864_E01,P03864,'A1','A1',True,False,False,False
+P03866_E01,P03866,'C21';'K140','C13';'K114',False,True,False,False
+P03867_E01,P03867,'A1','A1',True,False,False,False
+P03871_E01,P03871,'C21';'Left ventricular high voltage';'L146','C13';'J106';'L122',False,True,False,False
+P03873_E01,P03873,'A1','A1',True,False,False,False
+P03874_E01,P03874,'C23';'Left ventricular high voltage';'L147','C15';'J106';'L123',False,False,True,False
+P03876_E01,P03876,'C21';'L146','C13';'L122',False,True,False,False
+P03881_E01,P03881,'First-degree AV block';'L147','H74';'L123',False,False,True,False
+P03882_E01,P03882,'C21';'K143','C13';'K118',False,True,False,False
+P03883_E01,P03883,'A1','A1',True,False,False,False
+P03887_E01,P03887,'L147','L123',False,False,True,False
+P03888_E01,P03888,'C21';'J125';'L147','C13';'J(111+112+113)';'L123',False,True,True,False
+P03888_E02,P03888,'A1','A1',True,False,False,False
+P03889_E01,P03889,'A1','A1',True,False,False,False
+P03890_E01,P03890,'A2','A2',True,False,False,False
+P03894_E01,P03894,'C23';'L147','C15';'L123',False,False,True,False
+P03899_E01,P03899,'A1','A1',True,False,False,False
+P03900_E01,P03900,'A2','A2',True,False,False,False
+P03901_E02,P03901,'A2','A2',True,False,False,False
+P03903_E01,P03903,'A1','A1',True,False,False,False
+P03904_E01,P03904,'C21';'L145+Modifier363','C13';'L121+Elevation',False,True,False,False
+P03904_E02,P03904,'C21','C13',False,True,False,False
+P03904_E03,P03904,'C21','C13',False,True,False,False
+P03905_E01,P03905,'C23';'L147','C15';'L123',False,False,True,False
+P03906_E01,P03906,'C23';'L147','C15';'L123',False,False,True,False
+P03908_E01,P03908,'L147','L123',False,False,True,False
+P03910_E01,P03910,'A1','A1',True,False,False,False
+P03911_E01,P03911,'L147','L123',False,False,True,False
+P03912_E01,P03912,'A1','A1',True,False,False,False
+P03916_E01,P03916,'A1','A1',True,False,False,False
+P03917_E01,P03917,'C21';'I101','C13';'I83',False,True,False,False
+P03919_E01,P03919,'L147','L123',False,False,True,False
+P03920_E01,P03920,'C21';'Left ventricular high voltage';'L145+Modifier362';'L145+Modifier363';'Abnormal Q wave','C13';'J106';'L121+Depression';'L121+Elevation';'L134',False,True,False,False
+P03921_E01,P03921,'Prolonged QTc interval','L125',False,False,False,True
+P03921_E02,P03921,'A1','A1',True,False,False,False
+P03922_E01,P03922,'A1','A1',True,False,False,False
+P03923_E01,P03923,'C21';'K142';'L146','C13';'K117';'L122',False,True,False,False
+P03924_E01,P03924,'C21';'L147';'Suggests208','C13';'L123';'Hyperkalemia',False,True,True,False
+P03925_E01,P03925,'A2','A2',True,False,False,False
+P03929_E01,P03929,'L147','L123',False,False,True,False
+P03931_E01,P03931,'A1','A1',True,False,False,False
+P03935_E01,P03935,'C21';'L146','C13';'L122',False,True,False,False
+P03936_E01,P03936,'C23';'Prolonged QTc interval','C15';'L125',False,False,False,True
+P03943_E01,P03943,'C21','C13',False,True,False,False
+P03945_E01,P03945,'L147','L123',False,False,True,False
+P03947_E01,P03947,'L148';'Prolonged QTc interval','L124';'L125',False,False,False,True
+P03948_E01,P03948,'A2','A2',True,False,False,False
+P03949_E01,P03949,'C21';'I101';'I105','C13';'I83';'I86',False,True,False,False
+P03950_E01,P03950,'C21';'L145+Modifier363';'L147';'Suggests208';'Suggests210','C13';'L121+Elevation';'L123';'Hyperkalemia';'Hypocalcemia',False,True,True,False
+P03951_E01,P03951,'A2','A2',True,False,False,False
+P03952_E01,P03952,'A1','A1',True,False,False,False
+P03954_E02,P03954,'A2','A2',True,False,False,False
+P03956_E01,P03956,'L147','L123',False,False,True,False
+P03957_E01,P03957,'A1','A1',True,False,False,False
+P03958_E01,P03958,'A2','A2',True,False,False,False
+P03959_E01,P03959,'A2','A2',True,False,False,False
+P03960_E01,P03960,'A1','A1',True,False,False,False
+P03962_E01,P03962,'C22';'Left ventricular high voltage';'L147';'Suggests208','C14';'J106';'L123';'Hyperkalemia',False,False,True,False
+P03963_E01,P03963,'A1','A1',True,False,False,False
+P03966_E01,P03966,'C21','C13',False,True,False,False
+P03967_E01,P03967,'L147';'Prolonged QTc interval';'Suggests211','L123';'L125';'Hypokalemia or drug effect',False,False,True,True
+P03968_E01,P03968,'A1','A1',True,False,False,False
+P03970_E01,P03970,'A1','A1',True,False,False,False
+P03972_E01,P03972,'A2','A2',True,False,False,False
+P03973_E01,P03973,'C21';'G72';'I101';'I105';'J125';'K141';'K143';'L146';'Abnormal Q wave','C13';'G67';'I83';'I86';'J(111+112+113)';'K115';'K118';'L122';'L134',False,True,False,False
+P03973_E03,P03973,'C21';'I101';'I105';'J125';'L146';'Abnormal Q wave';'N(180+181)','C13';'I83';'I86';'J(111+112+113)';'L122';'L134';'N(143+144)',False,True,False,False
+P03973_E04,P03973,'C21';'I101';'I105';'J125';'L146';'Abnormal Q wave';'N(180+181)','C13';'I83';'I86';'J(111+112+113)';'L122';'L134';'N(143+144)',False,True,False,False
+P03973_E05,P03973,'C21';'F62';'H88','C13';'F57';'H80',False,True,False,False
+P03973_E06,P03973,'C21';'I101';'I105';'J125';'K141';'K143';'L146';'Abnormal Q wave','C13';'I83';'I86';'J(111+112+113)';'K115';'K118';'L122';'L134',False,True,False,False
+P03973_E07,P03973,'C21';'F60+Modifier310';'F60+Modifier341';'I101';'I105';'J125';'L146';'Abnormal Q wave','C13';'F55+Frequent';'F63';'I83';'I86';'J(111+112+113)';'L122';'L134',False,True,False,False
+P03973_E08,P03973,'C21';'D30+Modifier308';'E52';'I101';'I105';'K143';'L146';'Abnormal Q wave','C13';'D21+Occasional';'E50';'I83';'I86';'K118';'L122';'L134',False,True,False,False
+P03973_E09,P03973,'C21';'I101';'I105';'L146';'Abnormal Q wave','C13';'I83';'I86';'L122';'L134',False,True,False,False
+P03973_E10,P03973,'C21';'F62';'H88','C13';'F57';'H80',False,True,False,False
+P03973_E12,P03973,'C21';'I101';'I105';'J125';'K141';'K143';'L146';'Abnormal Q wave','C13';'I83';'I86';'J(111+112+113)';'K115';'K118';'L122';'L134',False,True,False,False
+P03973_E13,P03973,'C21';'I101';'L146','C13';'I83';'L122',False,True,False,False
+P03974_E01,P03974,'C23';'L145+Modifier363';'L147';'Suggests208';'Suggests210','C15';'L121+Elevation';'L123';'Hyperkalemia';'Hypocalcemia',False,False,True,False
+P03975_E01,P03975,'A1','A1',True,False,False,False
+P03978_E01,P03978,'Prolonged QTc interval','L125',False,False,False,True
+P03980_E01,P03980,'C21';'Left ventricular high voltage';'Prolonged QTc interval','C13';'J106';'L125',False,True,False,True
+P03980_E02,P03980,'C21','C13',False,True,False,False
+P03980_E03,P03980,'A1','A1',True,False,False,False
+P03983_E01,P03983,'Prolonged QTc interval','L125',False,False,False,True
+P03985_E01,P03985,'A2','A2',True,False,False,False
+P03986_E01,P03986,'L147','L123',False,False,True,False
+P03987_E01,P03987,'C23';'Prolonged QTc interval','C15';'L125',False,False,False,True
+P03988_E02,P03988,'A1','A1',True,False,False,False
+P03989_E01,P03989,'A1','A1',True,False,False,False
+P03992_E01,P03992,'C21';'L146';'L147';'L148';'Prolonged QTc interval';'Suggests211','C13';'L122';'L123';'L124';'L125';'Hypokalemia or drug effect',False,True,True,True
+P03993_E01,P03993,'C21';'I101','C13';'I83',False,True,False,False
+P03995_E02,P03995,'A2','A2',True,False,False,False
+P03997_E01,P03997,'K142';'L145';'L147';'Suggests208';'Suggests210','K117';'L121';'L123';'Hyperkalemia';'Hypocalcemia',False,False,True,False
+P03998_E01,P03998,'C21';'L147','C13';'L123',False,True,True,False

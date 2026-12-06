@@ -1,0 +1,14 @@
+Item,Count
+Unique patients,507
+Valid examinations,566
+Normal patients,171
+Abnormal patients,350
+QTc patients,44
+Sinus patients,184
+TWave patients,225
+Four-class eligible examinations,466
+Four-class Normal examinations,175
+Four-class Sinus examinations,123
+Four-class TWave examinations,140
+Four-class QTc examinations,28
+Four-class overlap exclusions,100

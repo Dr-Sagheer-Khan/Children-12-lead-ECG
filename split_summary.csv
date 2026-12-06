@@ -1,0 +1,4 @@
+Split,Unique_Patients,Examinations,Normal,Abnormal,QTc,Sinus,TWave,Four_Class_Eligible,MC_Normal,MC_Sinus,MC_TWave,MC_QTc
+test,76,78,25,53,6,30,33,63,25,16,19,3
+train,355,407,125,282,39,150,165,336,125,90,99,22
+validation,76,81,25,56,6,29,35,67,25,17,22,3
